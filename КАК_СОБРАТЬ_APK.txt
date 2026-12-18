@@ -1,0 +1,20 @@
+ПИКСЕЛЬ МАФИЯ — APK со встроенным сервером (интернет нужен ТОЛЬКО для сборки, не для игры)
+
+ВАРИАНТ 1 — ЧЕРЕЗ TERMUX + GITHUB (без компьютера)
+ 1. Создай на github.com пустой репозиторий (например pixelmafia).
+ 2. В Termux:   pkg install git unzip
+                unzip PixelMafia-android.zip -d pixelmafia && cd pixelmafia
+                git init && git add -A && git commit -m apk
+                git branch -M main
+                git remote add origin https://github.com/ТВОЙ_НИК/pixelmafia.git
+                git push -u origin main      (логин + Personal Access Token вместо пароля)
+ 3. На GitHub открой вкладку Actions → Build APK → дождись зелёной галочки (3–6 минут).
+ 4. Внутри запуска скачай Artifacts → PixelMafia-apk → внутри app-debug.apk. Поставь на телефоны.
+
+ВАРИАНТ 2 — ANDROID STUDIO НА КОМПЬЮТЕРЕ: File → Open папку проекта → Build → Build APK(s).
+
+КАК ИГРАТЬ БЕЗ ИНТЕРНЕТА
+ • Хост включает точку доступа. Остальные подключаются к ней по Wi-Fi.
+ • У всех ставишь один и тот же APK. Хост: «Создать комнату». Остальные: «Найти комнату» — комната появится сама.
+ • Друг без приложения может открыть в браузере http://IP_ХОСТА:8080 (IP обычно 192.168.43.1).
+ • Экран не гаснет сам. Пока игра идёт, приложение хоста должно быть открыто.
